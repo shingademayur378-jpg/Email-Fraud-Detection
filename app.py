@@ -6,8 +6,8 @@ import os
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Model file paths
-model_path = os.path.join(BASE_DIR, "model", "email_model.pkl")
-vectorizer_path = os.path.join(BASE_DIR, "model", "tfidf_vectorizer.pkl")
+model_path = os.path.join(BASE_DIR, "email_model.pkl")
+vectorizer_path = os.path.join(BASE_DIR, "tfidf_vectorizer.pkl")
 
 # Load trained model
 model = joblib.load(model_path)
